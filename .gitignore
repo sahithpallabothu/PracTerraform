@@ -1,0 +1,24 @@
+# Ignore Visual Studio temporary files
+.vs/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Terraform crash logs
+crash.log
+
+# Terraform plan output
+*.tfplan
+
+# Local override files
+*.tfvars
+*.tfvars.json
+
+# Directory used by terraform providers and plugins
+.terraform/
+
+#Exclude environment variable files
+*.env
+*.env.development
